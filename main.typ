@@ -73,6 +73,6 @@
     continuous-url: "https://github.com/ProjectKokage/kokage_book/releases/download/continuous/kokage_book.pdf",
     versioned-url: "https://github.com/ProjectKokage/kokage_book/releases/latest/download/kokage_book.pdf",
     x-account: "moon_kokage",
-    contact: "contact@kokage.moe",
+    contact: "doujin@orcalogy.com",
   )
 ]
